@@ -667,7 +667,7 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
   </section>
 
   <!-- UBICACIÓN -->
-  <!-- PENDIENTE: lugares, horas y links de Google Maps -->
+  <!-- PENDIENTE: nombres de los lugares (horas y links de Maps ya puestos) -->
   <section id="ubicacion" class="sec" style="text-align:center" data-nav="Ubicación">
     <span class="eyebrow rv">Dónde Celebramos</span>
     <h2 class="heading-sm rv">Ubicación</h2>
@@ -683,8 +683,12 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
           <p class="loc-sub">Tlalnepantla de Baz, Estado de México</p>
           <div class="loc-row">
             <svg class="loc-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <div class="loc-txt"><strong>Hora por confirmar</strong></div>
+            <div class="loc-txt"><strong>18:00 hrs</strong> · Ceremonia Religiosa</div>
           </div>
+          <a href="https://share.google/c2S0pVoJRt0hALrvQ" target="_blank" rel="noopener" class="btn-map" style="margin-top:20px">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            Cómo llegar
+          </a>
         </div>
       </div>
     </div>
@@ -700,14 +704,18 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
           <p class="loc-sub">Tlalnepantla de Baz, Estado de México</p>
           <div class="loc-row">
             <svg class="loc-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <div class="loc-txt"><strong>Hora por confirmar</strong></div>
+            <div class="loc-txt"><strong>20:00 hrs</strong> · Recepción</div>
           </div>
+          <a href="https://share.google/tCdmHTFg3yE4hzUib" target="_blank" rel="noopener" class="btn-map" style="margin-top:20px">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            Cómo llegar
+          </a>
         </div>
       </div>
     </div>
 
     <div class="cal-row rv" style="margin-top:26px">
-      <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Hannia+Zo%C3%A9&dates=20270313/20270314&details=Boda+de+Hannia+Zo%C3%A9+%C2%B7+13+de+marzo+de+2027&location=Tlalnepantla+de+Baz%2C+Estado+de+M%C3%A9xico" target="_blank" rel="noopener" class="btn-cal">
+      <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Hannia+Zo%C3%A9&dates=20270314T000000Z/20270314T050000Z&details=Ceremonia+18%3A00+hrs+%7C+Recepci%C3%B3n+20%3A00+hrs&location=Tlalnepantla+de+Baz%2C+Estado+de+M%C3%A9xico" target="_blank" rel="noopener" class="btn-cal">
         <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5C3.89 4 3 4.9 3 6v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v10zM7 11h5v5H7z"/></svg>
         Guardar en Calendario
       </a>
@@ -727,12 +735,12 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
           <div class="itv3-glow" id="itvGlow"></div>
           <div class="itv3-item">
             <div class="itv3-gem"></div>
-            <div class="itv3-time itv3-time--pend">Por confirmar</div>
+            <div class="itv3-time">18:00 hrs</div>
             <div class="itv3-ev">Ceremonia Religiosa</div>
           </div>
           <div class="itv3-item">
             <div class="itv3-gem itv3-gem-wine"></div>
-            <div class="itv3-time itv3-time--pend">Por confirmar</div>
+            <div class="itv3-time">20:00 hrs</div>
             <div class="itv3-ev">Recepción</div>
           </div>
           <div class="itv3-item">
@@ -1031,8 +1039,8 @@ function initMain(){
   if(window.__elyLife)window.__elyLife();
 
   /* Countdown — Estado de México usa CDT UTC-5 en mayo */
-  /* PENDIENTE: hora de la ceremonia; por ahora 00:00 del 13 de marzo de 2027 (CDMX) */
-  var target=new Date('2027-03-13T00:00:00-06:00');
+  /* Ceremonia 18:00 hrs (CDMX) */
+  var target=new Date('2027-03-13T18:00:00-06:00');
   function updateCd(){
     var diff=target-Date.now();
     if(diff<=0){
