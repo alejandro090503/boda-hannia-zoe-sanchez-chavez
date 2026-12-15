@@ -543,6 +543,42 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
   .gem-lit::after,.bb::before,.loc-float,.float-card,.dc-float,.btn-breathe{animation:none!important}
   .ely-menu,.ely-menu-list li{transition-duration:.2s!important}
 }
+
+/* ══════════════ INTERIOR ESTILO PERIÓDICO (Crónica de Sociedad) ══════════════ */
+:root{--bg:#F6EBD3;--surface:#EFE1C4;--paper-ink:#0B1640}
+body{background:var(--bg)}
+.wrap{background:var(--bg)}
+.wrap::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:var(--paper-grain);background-size:140px 140px}
+.wrap>section,.wrap>footer{position:relative}
+#cd-section{background:#EFE1C4}
+.heading-sm{font-family:'Italiana',serif;text-transform:uppercase;letter-spacing:.14em;font-size:32px;color:var(--paper-ink);
+  border-top:3px double rgba(11,22,64,.55);border-bottom:3px double rgba(11,22,64,.55);padding:12px 0;margin:6px auto 4px;max-width:330px}
+.heading-sm .w{padding:.1em .15em;margin:-.1em -.15em}
+.eyebrow{background:none!important;-webkit-text-fill-color:#5F4519!important;color:#5F4519!important;animation:none!important}
+.fam-role-lbl,.loc-venue-lbl,.cd-lbl,.sub{color:#5F4519!important}
+.card,.fam-card{border-radius:0;background:rgba(255,250,238,.7)}
+.card::before,.fam-card::before{border-radius:0}
+#cronica{padding:56px 22px 48px;text-align:center}
+.np{max-width:400px;margin:0 auto;color:var(--paper-ink);position:relative}
+.np-mast{font-family:'Italiana',serif;text-transform:uppercase;font-size:clamp(30px,9.2vw,42px);letter-spacing:.06em;line-height:1.05;
+  border-top:4px solid var(--paper-ink);padding-top:12px;margin:0}
+.np-edition{display:flex;justify-content:space-between;gap:8px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:13px;letter-spacing:.12em;
+  text-transform:uppercase;border-top:1px solid var(--paper-ink);border-bottom:3px double var(--paper-ink);padding:7px 2px;margin:10px 0 18px;text-align:center}
+.np-edition span{flex:1}
+.np-head{font-family:'Italiana',serif;font-size:clamp(27px,8vw,34px);line-height:1.12;text-transform:uppercase;letter-spacing:.03em;margin:0 0 10px}
+.np-deck{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:19px;line-height:1.4;margin:0 0 16px;
+  padding-bottom:14px;border-bottom:1px solid rgba(11,22,64,.5)}
+.np-body{columns:2;column-gap:20px;column-rule:1px solid rgba(11,22,64,.35);text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+  font-family:'Cormorant Garamond',serif;font-weight:500;font-size:17.5px;line-height:1.5}
+.np-body p{margin:0 0 10px}
+.np-body .drop::first-letter{float:left;font-family:'Italiana',serif;font-size:62px;line-height:.82;padding:6px 8px 0 0;color:var(--paper-ink)}
+.np-box{margin:18px 0 6px;border:2px solid var(--paper-ink);padding:12px 14px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:16.5px;line-height:1.45;background:rgba(255,250,238,.45)}
+.np-box b{display:block;font-family:'Italiana',serif;font-weight:400;font-size:19px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.np-sign{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:19px;margin-top:12px;text-align:right}
+.np-sign::before{content:"— "}
+.np-rule{height:3px;border-top:1px solid var(--paper-ink);border-bottom:1px solid var(--paper-ink);margin:16px 0 0}
+@media (max-width:340px){.np-body{columns:1}}
 </style>
 </head>
 <body>
@@ -623,6 +659,23 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
         <span class="inv-fc inv-fc--br"></span>
       </div>
     </div>
+  </section>
+
+  <!-- CRÓNICA DE SOCIEDAD (interior estilo periódico, pedido de la clienta) -->
+  <section id="cronica" data-nav="Crónica">
+    <article class="np rv">
+      <h2 class="np-mast">Crónica de Sociedad</h2>
+      <div class="np-edition"><span>Edición nupcial</span><span>Tlalnepantla de Baz</span><span>13 · III · 2027</span></div>
+      <h3 class="np-head">La sociedad entera comenta: Hannia Zoé contraerá matrimonio</h3>
+      <p class="np-deck">Una ceremonia religiosa y una recepción, ambas el sábado 13 de marzo, reunirán a familiares y amigos.</p>
+      <div class="np-body">
+        <p class="drop">Querido lector: nadie en Tlalnepantla de Baz habla de otra cosa. El sábado 13 de marzo de 2027, a las 18:00 hrs, se celebrará la ceremonia religiosa, y a las 20:00 hrs la recepción en honor de la novia.</p>
+        <p>Esta cronista tiene el honor de confirmar que usted figura entre los distinguidos invitados. Se ruega puntualidad y su mejor atuendo de gala.</p>
+      </div>
+      <div class="np-box"><b>Aviso a la distinguida sociedad</b>Confirme su asistencia a más tardar el 13 de febrero de 2027.</div>
+      <div class="np-sign">La Cronista</div>
+      <div class="np-rule"></div>
+    </article>
   </section>
 
   <!-- CUENTA REGRESIVA -->
@@ -1422,6 +1475,11 @@ function initStardust(){
 }
 
 /* ══════════════ 21st · 31 GALERÍA EN DIAGONAL PREMIUM ══════════════ */
+function initPaper(){
+  var c=document.createElement('canvas');c.width=c.height=140;var g=c.getContext('2d'),im=g.createImageData(140,140),d=im.data;
+  for(var i=0;i<d.length;i+=4){var n=90+Math.random()*80;d[i]=n*.8;d[i+1]=n*.65;d[i+2]=n*.4;d[i+3]=Math.random()*26;}
+  g.putImageData(im,0,0);document.documentElement.style.setProperty('--paper-grain','url('+c.toDataURL()+')');
+}
 function initDiag(){
   var diag=document.getElementById('galeria'),rig=document.getElementById('rig'),dttl=document.getElementById('dttl');
   if(!diag||!rig)return;
@@ -1453,7 +1511,7 @@ function initDiag(){
 /* ══════════════ CAPA DE VIDA (se llama desde initMain) ══════════════ */
 window.__elyLife=function(){
   if(window.__elyShowNav)window.__elyShowNav();
-  initGems();initBeams();initStardust();initDiag();
+  initGems();initBeams();initStardust();initDiag();initPaper();
   /* Títulos: reveal por palabra */
   document.querySelectorAll('.heading-sm,.heading:not(.heading-names)').forEach(function(t){
     var words=t.textContent.trim().split(/\s+/);
