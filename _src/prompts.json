@@ -1,0 +1,42 @@
+[
+ {
+  "archivo": "img/portada.webp",
+  "tipo": "imagen",
+  "formato": "6:5, 1800x1500",
+  "transparente": false,
+  "referencias": "Si ya hay foto de la quinceañera, adjuntarla para peinado y complexión",
+  "prompt": "Ilustración a pluma en estilo de libro inglés de la década de 1890 sobre la época de la Regencia (1810-1820): línea fina de plumilla, sombreado con rayado cruzado ligero, mucho aire, sin manchas ni acuarela. Una sola tinta azul marino #16296B sobre fondo blanco puro #FFFFFF. Sin color, sin grises planos, sin texto, sin letras, sin firma, sin marco, sin marca de agua. No imitar personajes, actores ni escenas de ninguna serie o película. Escena: una joven quinceañera de cuerpo entero, de pie al centro de un gran salón de baile de la Regencia, con vestido de talle imperio, falda larga con cauda corta, guantes largos y una tiara pequeña; sostiene un abanico cerrado y mira al frente con serenidad. A los lados, en segundo plano y con línea más ligera, cuatro parejas con fracs y vestidos de talle imperio se apartan para verla. Dos candelabros de velas en lo alto, piso de duela insinuado que se desvanece hacia los bordes. Formato horizontal 6:5, figuras completas con pies visibles y margen blanco alrededor."
+ },
+ {
+  "archivo": "img/iglesia.webp",
+  "tipo": "imagen",
+  "formato": "8:3, 1600x600",
+  "transparente": false,
+  "referencias": "Adjuntar foto real de la fachada de la Parroquia de Nuestra Señora de Guadalupe Porta Coeli y San Juan Pablo II (Tlalnepantla)",
+  "prompt": "Ilustración a pluma en estilo de libro inglés de la década de 1890 sobre la época de la Regencia (1810-1820): línea fina de plumilla, sombreado con rayado cruzado ligero, mucho aire, sin manchas ni acuarela. Una sola tinta azul marino #16296B sobre fondo blanco puro #FFFFFF. Sin color, sin grises planos, sin texto, sin letras, sin firma, sin marco, sin marca de agua. No imitar personajes, actores ni escenas de ninguna serie o película. Escena: la fachada de la iglesia de la fotografía adjunta, dibujada con fidelidad a su arquitectura real, vista de frente y completa, con un par de árboles ligeros a los lados y un carruaje abierto de la Regencia llegando por la izquierda. Formato panorámico 8:3, base del dibujo desvanecida en blanco y margen libre arriba."
+ },
+ {
+  "archivo": "img/salon-recepcion.webp",
+  "tipo": "imagen",
+  "formato": "8:3, 1600x600",
+  "transparente": false,
+  "referencias": "",
+  "prompt": "Ilustración a pluma en estilo de libro inglés de la década de 1890 sobre la época de la Regencia (1810-1820): línea fina de plumilla, sombreado con rayado cruzado ligero, mucho aire, sin manchas ni acuarela. Una sola tinta azul marino #16296B sobre fondo blanco puro #FFFFFF. Sin color, sin grises planos, sin texto, sin letras, sin firma, sin marco, sin marca de agua. No imitar personajes, actores ni escenas de ninguna serie o película. Escena: friso horizontal de un salón de baile de la Regencia en plena velada: seis parejas bailando vals de perfil y de tres cuartos, damas con vestido de talle imperio y caballeros de frac, guirnaldas de listón y flores colgando arriba de lado a lado y dos candelabros de velas. Todas las figuras del mismo tamaño, alineadas sobre una sola línea de piso, con los pies visibles. Formato panorámico 8:3, margen blanco alrededor."
+ },
+ {
+  "archivo": "sobre.jpg",
+  "tipo": "imagen",
+  "formato": "9:16, 1080x1920",
+  "transparente": false,
+  "referencias": "Adjuntar el sobre.jpg actual",
+  "prompt": "Edita la imagen adjunta de un sobre de invitación sin cambiar encuadre, papel marfil, rosas en relieve dorado, solapa, luz ni sombras. Cambia únicamente el lacre: azul marino profundo #16296B con brillo de cera natural y, dentro de su aro dorado, las iniciales \"HZ\" entrelazadas en caligrafía inglesa clásica, grabadas en relieve oro viejo, centradas y nítidas. Borra la inicial anterior por completo. Sin más texto, sin personas, fotorrealista, vertical 9:16, 1080x1920."
+ },
+ {
+  "archivo": "apertura.mp4",
+  "tipo": "video",
+  "formato": "9:16, 720x1280, 8 s, sin audio",
+  "transparente": false,
+  "referencias": "sobre.jpg nuevo como primer cuadro",
+  "prompt": "Anima la imagen adjunta durante 8 segundos con cámara completamente fija y luz cálida suave. Segundos 0 a 2: el sobre quieto, un brillo tenue recorre el lacre azul. Segundos 2 a 3.5: el lacre con las iniciales HZ se quiebra limpiamente y sus mitades se separan. Segundos 3.5 a 5.5: la solapa se abre hacia arriba con el peso natural del papel. Segundos 5.5 a 7: asoma una hoja de papel marfil en blanco. Segundos 7 a 8: un destello cálido nace en el centro, crece y termina en blanco total. Sin texto nuevo, sin manos ni personas, sin cambiar el diseño del sobre, sin cortes de cámara."
+ }
+]

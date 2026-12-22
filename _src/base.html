@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+<title>Hannia Zoé · Mis XV Años · 13 de marzo de 2027</title>
+<meta name="description" content="La Gaceta de Sociedad anuncia los XV años de la señorita Hannia Zoé. Sábado 13 de marzo de 2027, Tlalnepantla de Baz.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hannia Zoé · Mis XV Años">
+<meta property="og:description" content="Sábado 13 de marzo de 2027 · Tlalnepantla de Baz. Abre tu invitación.">
+<meta property="og:image" content="@@U@@/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="@@U@@/og-image.jpg">
+<meta name="theme-color" content="#FDFBF6">
+<script>if('scrollRestoration' in history)history.scrollRestoration='manual';document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Playfair+Display+SC:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FDFBF6;--champ:#F7E7CE;--ink:#16296B;--blue:#1E3A8A;--deep:#0F1D4D;--gold:#8A6526;--soft:#3A4877;
+  --d:'Playfair Display',Georgia,serif;--sc:'Playfair Display SC','Playfair Display',serif;--b:'Cormorant Garamond',Georgia,serif;--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0;font-variant-numeric:lining-nums!important}
+html{overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;background:#E9E4D8;color:var(--ink);font:600 19px/1.5 var(--b);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}button{font:inherit;color:inherit}
+.wrap{max-width:460px;margin:0 auto;position:relative;visibility:hidden;overflow:hidden;overflow:clip;background:var(--paper) url(img/papel.webp);box-shadow:0 0 60px rgba(15,29,77,.14)}
+section{position:relative;padding:58px 24px 0}
+
+/* piezas de imprenta */
+.dbl{height:6px;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink)}
+.dbl.up{border-top-width:1px;border-bottom-width:3px}
+.head{text-align:center;margin-bottom:26px}
+.head .k{display:flex;align-items:center;gap:12px;font:700 13.5px/1.2 var(--sc);letter-spacing:.16em;text-transform:lowercase;font-variant-caps:all-small-caps;font-size:17px;color:var(--gold)}
+.head .k::before,.head .k::after{content:"";flex:1;height:1px;background:var(--ink)}
+.head h2{font:900 clamp(33px,9.6vw,42px)/1.04 var(--d);letter-spacing:-.005em;margin-top:12px;text-wrap:balance}
+.head p{font:italic 500 19px/1.4 var(--d);color:var(--soft);margin-top:8px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 28px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:3px;
+  font:700 16px/1.1 var(--sc);letter-spacing:.08em;text-decoration:none;cursor:pointer;position:relative;overflow:hidden;transition:background .3s,transform .2s}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:36%;left:0;background:linear-gradient(100deg,transparent,rgba(247,231,206,.42),transparent);transform:translateX(-140%) skewX(-14deg)}
+.btn.in::after{animation:sheen 1.3s .5s ease-out 1}
+.btn:active{transform:scale(.97)}.btn:disabled{opacity:.55}
+.btn.ghost{background:transparent;color:var(--ink)}
+@keyframes sheen{to{transform:translateX(330%) skewX(-14deg)}}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+
+/* entradas: por defecto visibles; solo se ocultan si hay JS */
+.js .up1{opacity:0;transform:translateY(16px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--n,0)*130ms)}
+.js .on .up1,.js .up1.on{opacity:1;transform:none}
+.js .press img{clip-path:inset(0 0 100% 0);transition:clip-path 1.7s cubic-bezier(.55,.1,.25,1)}
+.js .press.side img{clip-path:inset(0 100% 0 0)}
+.js .press.on img,.js .on .press img{clip-path:inset(0)}
+
+/* sobre */
+#envelope-screen{position:fixed;inset:0;z-index:9000;background:#E8D9B8;overflow:hidden;cursor:pointer}
+#envImage,#envVideo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#envVideo{opacity:0;transition:opacity .4s}
+.env-tap{position:absolute;left:50%;bottom:max(56px,calc(env(safe-area-inset-bottom) + 40px));transform:translateX(-50%);white-space:nowrap;padding:14px 30px;background:rgba(253,251,246,.94);color:var(--ink);border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:3px;font:700 17px/1 var(--sc);letter-spacing:.08em;animation:tap 2.6s ease-in-out infinite}
+@keyframes tap{50%{transform:translateX(-50%) translateY(-6px)}}
+#env-flash{position:fixed;inset:0;z-index:9100;background:#FFFDF6;opacity:0;pointer-events:none;transition:opacity .45s}
+
+/* primera plana */
+#hero{padding:max(18px,env(safe-area-inset-top)) 20px 0;text-align:center}
+.ears{display:flex;justify-content:space-between;font:700 15px/1.2 var(--b);padding-bottom:8px}
+.mast{font:900 clamp(38px,11.3vw,51px)/.95 var(--d);letter-spacing:-.015em;padding:13px 0 12px}
+.mast small{display:block;font:italic 500 .46em/1 var(--d);letter-spacing:.02em;margin-bottom:5px}
+.dateline{display:grid;grid-template-columns:auto 1fr auto;gap:8px;font:700 15.5px/1.2 var(--b);padding:8px 0}
+.kick{font:italic 500 20px/1.3 var(--d);color:var(--soft);margin-top:20px}
+.name{font:900 clamp(55px,17.2vw,78px)/.9 var(--d);letter-spacing:-.025em;margin:6px 0 10px;text-transform:none}
+.name span{display:block}
+.xv{display:flex;align-items:center;gap:14px;font:700 25px/1 var(--sc);color:var(--gold);letter-spacing:.06em}
+.xv::before,.xv::after{content:"";flex:1;height:5px;border:solid var(--ink);border-width:1px 0}
+#hero .press{margin:10px -20px 0}
+#hero .press img{width:100%}
+.cap{font:italic 500 17px/1.35 var(--d);color:var(--soft);padding:10px 6px 12px;text-wrap:balance}
+
+/* crónica */
+.cron{font-size:20.5px;line-height:1.47;text-align:left;text-wrap:pretty}
+.cron::first-letter{font:900 84px/.72 var(--d);float:left;padding:9px 9px 0 0;color:var(--blue)}
+.cron .press{float:right;width:44%;margin:4px -8px 4px 10px;shape-margin:6px}
+.firma{font:italic 700 21px/1.3 var(--d);text-align:right;margin-top:14px}
+
+/* cuenta */
+.cuenta{border:solid var(--ink);border-width:3px 0 1px;display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr}
+.cuenta div{text-align:center;padding:14px 0 11px;border-left:1px solid var(--ink)}.cuenta div:first-child{border:0}
+.cuenta b{display:block;font:900 clamp(38px,11.4vw,52px)/1 var(--d);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.03em;transform-origin:50% 100%}
+.cuenta b.t{animation:tipo .42s var(--ease)}
+@keyframes tipo{0%{transform:translateY(-9px) scaleY(.55);opacity:.15}}
+.cuenta span{font:700 16px/1.2 var(--b)}
+.ruta{overflow:hidden;margin:4px -24px 0}
+.ruta img{width:88%;margin:0 auto;animation:trote .62s ease-in-out infinite alternate;transform-origin:70% 90%}
+@keyframes trote{from{transform:translateY(0) rotate(-.35deg)}to{transform:translateY(-3px) rotate(.4deg)}}
+
+/* familia */
+.fam{display:grid;gap:22px;text-align:center}
+.fam h3{font:700 19px/1.2 var(--sc);color:var(--gold);letter-spacing:.04em}
+.fam p{font:700 28px/1.2 var(--d);margin-top:4px}
+.fam .res{font:italic 500 19px/1.4 var(--d);color:var(--soft)}
+
+/* avisos */
+.avisos{display:grid;gap:48px;margin-top:44px}
+.aviso{text-align:center;text-wrap:balance;position:relative;border:1px solid var(--ink);outline:3px solid var(--ink);outline-offset:4px;margin:0 7px;padding:20px 18px 26px}
+.aviso .tag{font:italic 700 21px/1.2 var(--d);color:var(--gold)}
+.aviso h3{font:900 27px/1.12 var(--d);margin:10px 0 8px;text-wrap:balance}
+.aviso .h{font:700 21px/1.35 var(--b);border:solid var(--ink);border-width:1px 0;padding:8px 0;margin:0 0 12px}
+.aviso .btn{margin-top:14px}
+.aviso .press img{width:100%;max-height:230px;object-fit:contain;margin:0 auto}
+.sello{position:absolute;right:-13px;top:-38px;width:86px;height:86px;border:2px solid var(--blue);border-radius:50%;display:grid;place-content:center;text-align:center;color:var(--blue);background:var(--paper);font:900 25px/.95 var(--d);transform:rotate(12deg);box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px var(--blue)}
+.sello i{font:700 13px/1.1 var(--b);display:block}
+.js .sello{opacity:0;transform:rotate(-14deg) scale(1.9)}
+.js .on .sello{opacity:1;transform:rotate(12deg);transition:transform .38s .75s cubic-bezier(.4,0,.3,1.35),opacity .16s .75s}
+
+/* itinerario */
+.prog{list-style:none;border-top:3px solid var(--ink)}
+.prog li{display:grid;grid-template-columns:1fr 112px;align-items:center;gap:12px;border-bottom:1px solid var(--ink);padding:14px 0;min-height:112px}
+.prog .hr{font:900 34px/1 var(--d);letter-spacing:-.02em;white-space:nowrap}
+.prog .hr small{font:700 18px/1 var(--b);letter-spacing:0;margin-left:5px}
+.prog .ev{font:italic 500 22px/1.2 var(--d);margin-top:6px}
+.prog img{max-height:104px;width:auto;margin:0 auto}
+.prog li:last-child{border-bottom-width:3px}
+
+/* figurín */
+.figs{display:grid;grid-template-columns:1fr 1fr;border:solid var(--ink);border-width:3px 0 1px}
+.figs figure{padding:16px 6px 12px;text-align:center}.figs figure+figure{border-left:1px solid var(--ink)}
+.figs .press{height:232px;display:flex;align-items:flex-end;justify-content:center}.figs img{max-height:232px;width:auto}
+figcaption{font:700 20px/1.2 var(--sc);margin-top:12px}
+.evita{display:flex;gap:18px;align-items:center;margin-top:24px}
+.evita i{flex:none;width:66px;height:80px;background:#011d57;border:5px solid var(--paper);outline:1px solid var(--ink)}
+.evita b{font:700 21px/1.2 var(--d);display:block}
+
+/* retratos */
+.rueda{height:372px;perspective:1100px;margin:0 -24px;overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.aro{position:absolute;left:50%;width:0;height:340px;transform-style:preserve-3d}
+.lam{position:absolute;left:-104px;top:14px;width:208px;height:300px;background:var(--paper);border:1px solid var(--ink);padding:9px;backface-visibility:hidden}
+.lam div{height:100%;border:1px solid var(--ink);display:grid;place-items:center;overflow:hidden;background:linear-gradient(#fff,var(--champ))}
+.lam img{max-height:262px;max-width:174px;pointer-events:none}
+.lam img.foto{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+
+/* regalos */
+.clas{border:3px solid var(--ink);padding:26px 20px 28px;text-align:center;background:var(--champ);position:relative}
+.clas::before{content:"";position:absolute;inset:4px;border:1px solid var(--ink);pointer-events:none}
+.clas h3{font:900 36px/1.05 var(--d)}
+.clas p{margin-top:12px;text-wrap:pretty}
+
+/* álbum */
+.alb{display:grid;grid-template-columns:138px 1fr;gap:20px;align-items:center;border:solid var(--ink);border-width:3px 0 1px;padding:20px 0}
+.album-qr img{width:138px}.album-qr.bloqueado img{filter:blur(5px);opacity:.7}
+.album-qr.bloqueado~* .btn{display:none}.album-qr:not(.bloqueado)~* .album-aviso{display:none}
+.album-aviso{font:italic 500 17.5px/1.4 var(--d);color:var(--soft);margin-top:8px}
+
+/* cupón */
+.cupon{border:2px dashed var(--ink);padding:26px 18px 24px;text-align:center;background:linear-gradient(#fff,rgba(247,231,206,.55));transform-origin:0 0;transition:transform 1s .3s var(--ease),box-shadow 1s .3s}
+.js .on .cupon{transform:rotate(-.9deg) translateY(-2px);box-shadow:0 18px 30px -16px rgba(15,29,77,.42)}
+.rsvp-guest{font:900 30px/1.12 var(--d);margin:2px 0 8px;overflow-wrap:anywhere}
+.rsvp-pases-display{display:inline-flex;align-items:baseline;gap:10px;border:solid var(--ink);border-width:1px 0;padding:6px 16px;margin:14px 0 4px}
+.rsvp-pases-num{font:900 36px/1 var(--d)}
+.rsvp-toggle{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 14px}
+.rsvp-toggle-btn{min-height:52px;background:var(--paper);border:1px solid var(--ink);font:700 18px/1.1 var(--b);cursor:pointer;padding:6px}
+.rsvp-toggle-btn.on{background:var(--ink);color:var(--paper)}
+.rsvp-fields{flex-direction:column;gap:10px;margin-bottom:16px}
+.rsvp-input{width:100%;min-height:50px;padding:10px 12px;background:#fff;border:0;border-bottom:2px solid var(--ink);border-radius:0;font:600 18px/1.2 var(--b);color:var(--ink)}
+.rsvp-input::placeholder{color:#5D6892;opacity:1}
+#rsvp-confirm-btn{width:calc(100% - 8px)}
+#rsvp-feedback{font:700 17px/1.4 var(--b);margin-top:12px}#rsvp-feedback.err{color:#96281F}
+.rsvp-gracias-title{font:900 27px/1.15 var(--d);margin-bottom:8px}.rsvp-gracias-sub{margin-bottom:18px}
+.confetti{position:fixed;top:0;left:0;width:8px;height:12px;z-index:9500;pointer-events:none}
+
+/* contraportada */
+#footer{margin-top:64px;background:var(--deep);color:var(--champ);text-align:center;padding:44px 0 calc(118px + env(safe-area-inset-bottom));position:relative;overflow:hidden}
+#footer .pav{-webkit-mask-image:linear-gradient(#000 72%,transparent 97%);mask-image:linear-gradient(#000 72%,transparent 97%);width:min(330px,80%);margin:0 auto 6px;filter:brightness(0) invert(.93) sepia(.35)}
+#footer h2{font:900 46px/1 var(--d);margin:16px 0 6px}
+#footer p{padding:0 24px}
+.tira{border:solid rgba(247,231,206,.6);border-width:1px 0;padding:10px 0;margin:28px 0 24px;white-space:nowrap;font:italic 500 21px/1.2 var(--d);overflow:hidden}
+.tira div{display:inline-block;animation:tira 26s linear infinite}
+@keyframes tira{to{transform:translateX(-50%)}}
+#footer a{color:var(--champ);font-size:17px;text-underline-offset:4px;display:inline-block;padding:10px}
+
+/* menú */
+.ely-nav{position:fixed;z-index:990;left:50%;bottom:max(14px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:6px;background:rgba(253,251,246,.96);border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:2px;padding:5px 6px 5px 10px;opacity:0;visibility:hidden;transform:translate(-50%,40px);transition:opacity .6s,transform .7s var(--ease),visibility 0s .7s}
+.ely-nav.show{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .6s,transform .7s var(--ease)}
+.ely-nav-mono{font:900 23px/44px var(--d);min-width:44px;text-align:center;color:var(--ink);text-decoration:none}
+.ely-nav-links{display:none;position:relative}
+.ely-nav-links a{position:relative;z-index:1;font:700 16px/1 var(--b);color:var(--ink);text-decoration:none;padding:14px 10px;display:inline-block;transition:color .3s}
+.ely-nav-links a.on{color:var(--paper)}
+.ely-nav-ind{position:absolute;left:0;top:0;height:100%;background:var(--ink);opacity:0;transition:transform .5s var(--ease),width .5s var(--ease)}
+.ely-nav-sep{width:1px;height:24px;background:var(--ink);opacity:.4}
+.ely-nav-share,.ely-nav-menu,.ely-menu-close{border:0;background:none;cursor:pointer;min-height:44px;font:700 17px/1 var(--b);padding:0 12px}
+.ely-nav-menu{background:var(--ink);color:var(--paper);padding:0 18px}
+.ely-menu{position:fixed;inset:0;z-index:1001;background:var(--paper) url(img/papel.webp);clip-path:circle(0% at 70% 96%);visibility:hidden;transition:clip-path .6s var(--ease),visibility 0s .6s;display:flex;flex-direction:column;padding:16px 26px max(18px,env(safe-area-inset-bottom))}
+.ely-menu.open{clip-path:circle(150% at 70% 96%);visibility:visible;transition:clip-path .6s var(--ease)}
+.ely-menu-top{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink);padding-bottom:8px;font:900 23px/1 var(--d)}
+.ely-menu-list{list-style:none;flex:1;display:flex;flex-direction:column;justify-content:center;overflow-y:auto}
+.ely-menu-list a{display:flex;gap:16px;align-items:baseline;min-height:44px;color:var(--ink);text-decoration:none;font:700 clamp(25px,7.4vw,33px)/1.35 var(--d);border-bottom:1px solid rgba(22,41,107,.3)}
+.ely-menu-list .n{font:700 17px/1 var(--b);color:var(--gold);min-width:22px}
+.ely-menu-list a.on{font-style:italic;color:var(--blue)}
+.ely-menu-foot{text-align:center;font-size:17px;padding-top:12px}
+@media(min-width:1024px){.ely-nav{bottom:auto;top:16px;transform:translate(-50%,-40px)}.ely-nav-links{display:flex}.ely-nav-menu{display:none}}
+
+/* vinilo */
+.vin{position:fixed;z-index:985;right:14px;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 70px);width:58px;height:58px;border:0;border-radius:50%;padding:0;cursor:pointer;background:none;filter:drop-shadow(0 5px 9px rgba(15,29,77,.4));opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .5s,transform .5s var(--ease)}
+.vin.show{opacity:1;transform:none;pointer-events:auto}
+.vin i{position:absolute;inset:0;border-radius:50%;display:grid;place-content:center;font:italic 900 15px/1 var(--d);color:var(--ink);background:radial-gradient(circle,var(--champ) 0 35%,transparent 36%),conic-gradient(from 20deg,transparent 0 8%,rgba(255,255,255,.2) 12%,transparent 17% 57%,rgba(255,255,255,.2) 62%,transparent 67%),repeating-radial-gradient(circle,var(--deep) 0 2px,#1B2C66 2px 3px);animation:gira 4s linear infinite;animation-play-state:paused}
+.vin.play i{animation-play-state:running}
+.vin::after{content:"";position:absolute;inset:0;margin:auto;width:20px;height:20px;border-radius:50%;background:var(--ink);opacity:0;transition:opacity .25s}
+.vin::before{content:"";position:absolute;z-index:1;inset:0;margin:auto;border:solid transparent;border-width:5px 0 5px 9px;border-left-color:var(--champ);width:0;height:0;translate:1px 0;opacity:0;transition:opacity .25s}
+.vin:not(.play)::after,.vin:not(.play)::before{opacity:1}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media(min-width:1024px){.vin{bottom:26px;right:26px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.js .up1,.js .sello{opacity:1;transform:none;transition:none}.js .press img,.js .press.side img{clip-path:none}}
+</style>
+</head>
+<body>
+<div id="envelope-screen" role="button" tabindex="0" aria-label="Abrir la invitación">
+  <img id="envImage" src="sobre.jpg" alt="Sobre marfil con lacre azul y la inicial H">
+  <video id="envVideo" src="apertura.mp4" poster="sobre.jpg" muted playsinline preload="auto"></video>
+  <div class="env-tap">Toca para abrir</div>
+</div>
+<div id="env-flash"></div>
+
+<nav class="ely-nav" id="elyNav" aria-label="Secciones">
+  <a href="#hero" class="ely-nav-mono" data-go="hero" aria-label="Inicio">HZ</a>
+  <div class="ely-nav-links" id="elyNavLinks"><span class="ely-nav-ind" id="elyNavInd"></span></div>
+  <span class="ely-nav-sep"></span>
+  <button class="ely-nav-share" id="elyShare" type="button">Compartir</button>
+  <button class="ely-nav-menu" id="elyMenuBtn" type="button" aria-expanded="false" aria-controls="elyMenu">Menú</button>
+</nav>
+<div class="ely-menu" id="elyMenu" aria-hidden="true">
+  <div class="ely-menu-top"><span>Índice</span><button class="ely-menu-close" id="elyMenuClose" type="button">Cerrar</button></div>
+  <ol class="ely-menu-list" id="elyMenuList"></ol>
+  <p class="ely-menu-foot">13 de marzo de 2027, Tlalnepantla de Baz</p>
+</div>
+
+<main class="wrap">
+  <section id="hero" data-nav="Portada">
+    <div class="ears"><span>Edición de gala</span><span>Número XV</span></div>
+    <div class="dbl"></div>
+    <div class="mast"><small>La Gaceta de</small>Sociedad</div>
+    <div class="dbl up"></div>
+    <div class="dateline"><span>Tlalnepantla de Baz</span><span></span><span>Sábado 13 de marzo de 2027</span></div>
+    <div class="dbl up" style="border-top-width:0;border-bottom-width:1px;height:1px"></div>
+    <p class="kick">Se presenta en sociedad la señorita</p>
+    <h1 class="name"><span>Hannia</span><span>Zoé</span></h1>
+    <div class="xv">Mis XV Años</div>
+    <!-- img/portada.webp: nombre fijo; se reemplaza el archivo cuando llegue la pieza o la foto -->
+    <div class="press"><img src="img/portada.webp" width="900" height="750" alt="Grabado de un salón de baile de la Regencia"></div>
+    <p class="cap">El salón se prepara para la velada más esperada de la temporada.</p>
+  </section>
+
+  <section id="cronica" data-nav="Crónica">
+    <div class="head"><div class="k">Crónica de sociedad</div><h2>El acontecimiento de la temporada</h2></div>
+    <!-- Texto inicial de los XV de Paola Fernanda, pedido por la clienta (11-nov), sin el baile de máscaras -->
+    <div class="cron">Queridos y gentiles lectores: <span class="press side"><img src="img/autora.webp" width="620" height="900" alt="Dama de época escribiendo en su escritorio"></span>esta autora se complace en anunciar el acontecimiento más esperado de la temporada. La señorita Hannia Zoé hará su gran presentación en sociedad al celebrar sus quince años. Con el corazón lleno de ilusión, el honor de su presencia se solicita para acompañarla en esta velada de gala, digna de la mejor de las temporadas. Que ninguna dama ni caballero de bien ose faltar.</div>
+    <p class="firma">La autora de esta gaceta</p>
+  </section>
+
+  <section id="cuenta" data-nav="Cuenta">
+    <div class="head"><div class="k">Última hora</div><h2>Ya se alistan los carruajes</h2><p>Falta muy poco para el sábado 13 de marzo</p></div>
+    <div class="cuenta"><div><b id="cD">0</b><span>días</span></div><div><b id="cH">0</b><span>horas</span></div><div><b id="cM">0</b><span>min</span></div><div><b id="cS">0</b><span>seg</span></div></div>
+    <div class="ruta"><img src="img/carruaje.webp" width="760" height="560" alt="Carruaje tirado por un caballo"></div>
+  </section>
+
+  <section id="familia" data-nav="Familia">
+    <div class="head"><div class="k">Notas de familia</div><h2>Con la bendición de los suyos</h2></div>
+    <div class="fam grp">
+      <!-- PENDIENTE: nombres de los padres -->
+      <div class="up1"><h3>Mis padres</h3><p class="res">Sus nombres se anunciarán en la próxima edición</p></div>
+      <div class="dbl up1" style="--n:1;width:90px;margin:0 auto"></div>
+      <div class="up1" style="--n:2"><h3>Padrinos</h3><p>Lucía Salinas Medina</p></div>
+    </div>
+  </section>
+
+  <section id="lugares" data-nav="Lugares">
+    <div class="head"><div class="k">Avisos oficiales</div><h2>Dónde habrá de celebrarse</h2></div>
+    <div class="avisos">
+      <article class="aviso grp"><div class="sello">6:00<i>pm</i></div>
+        <p class="tag">La misa</p><div class="press side"><img src="img/iglesia.webp" width="640" height="240" alt="Carruaje camino a la misa"></div>
+        <h3>Parroquia de Nuestra Señora de Guadalupe Porta Coeli y San Juan Pablo II</h3><p>Tlalnepantla de Baz, Estado de México</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Parroquia+de+Nuestra+Se%C3%B1ora+de+Guadalupe+Porta+Coeli+y+San+Juan+Pablo+II">Cómo llegar</a></article>
+      <article class="aviso grp"><div class="sello">7:30<i>pm</i></div>
+        <p class="tag">La recepción</p><div class="press side"><img src="img/salon-recepcion.webp" width="760" height="280" alt="Fila de parejas en un baile de época"></div>
+        <h3>WTC Mexiquense</h3><p class="h">Recepción en el salón, 7:30 pm<br>Inicio del evento, 8:00 pm</p><p>Tlalnepantla de Baz, Estado de México</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=WTC+Mexiquense+Tlalnepantla+de+Baz">Cómo llegar</a></article>
+    </div>
+    <p style="text-align:center;margin-top:34px"><a class="btn ghost" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+A%C3%B1os+de+Hannia+Zo%C3%A9&dates=20270314T000000Z/20270314T070000Z&details=Misa+6%3A00+pm.+Recepci%C3%B3n+7%3A30+pm&location=WTC+Mexiquense%2C+Tlalnepantla+de+Baz">Guardar la fecha</a></p>
+  </section>
+
+  <section id="programa" data-nav="Programa">
+    <div class="head"><div class="k">Orden de la velada</div><h2>Programa de la noche</h2></div>
+    <ul class="prog">
+      <li class="grp"><div><div class="hr">6:00<small>pm</small></div><div class="ev">Misa</div></div><div class="press"><img src="img/calesa.webp" alt=""></div></li>
+      <li class="grp"><div><div class="hr">7:30<small>pm</small></div><div class="ev">Recepción salón</div></div><div class="press"><img src="img/llegada.webp" alt=""></div></li>
+      <li class="grp"><div><div class="hr">8:00<small>pm</small></div><div class="ev">Inicio de evento</div></div><div class="press"><img src="img/salon.webp" alt=""></div></li>
+      <li class="grp"><div><div class="hr">8:30<small>pm</small></div><div class="ev">Vals</div></div><div class="press"><img src="img/baile.webp" alt=""></div></li>
+      <li class="grp"><div><div class="hr">9:00<small>pm</small></div><div class="ev">Cena</div></div><div class="press"><img src="img/cena.webp" alt=""></div></li>
+    </ul>
+  </section>
+
+  <section id="figurin" data-nav="Vestimenta">
+    <div class="head"><div class="k">El figurín</div><h2>Gala</h2><p>Así se vestirá la buena sociedad esta temporada</p></div>
+    <div class="figs">
+      <figure><div class="press"><img src="img/damas.webp" alt="Damas con vestido de gala de época"></div><figcaption>Damas</figcaption></figure>
+      <figure><div class="press"><img src="img/caballeros.webp" alt="Caballeros de época"></div><figcaption>Caballeros</figcaption></figure>
+    </div>
+    <div class="evita"><i aria-hidden="true"></i><div><b>Color a evitar: azul marino</b>Agradecemos no vestir este tono.</div></div>
+  </section>
+
+  <section id="retratos" data-nav="Retratos">
+    <div class="head"><div class="k">Galería</div><h2>Retratos de la temporada</h2></div>
+    <!-- PENDIENTE: fotos. Cambiar RETRATOS en el JS por fotos (foto:true) -->
+    <div class="rueda" id="rueda"><div class="aro" id="aro"></div></div>
+    <p class="cap" style="text-align:center">Desliza para ver las láminas</p>
+  </section>
+
+  <section id="regalos" data-nav="Regalos">
+    <div class="head"><div class="k">Anuncios clasificados</div><h2>Un detalle de cariño</h2></div>
+    <div class="clas grp"><p class="up1" style="margin:0">Su compañía es el mejor obsequio. Si desea tener un detalle con la señorita Hannia Zoé, habrá</p><h3 class="up1" style="--n:1;margin-top:12px">Lluvia de sobres</h3><p class="up1" style="--n:2">Encontrará un buzón para recibirlos el día de la celebración.</p></div>
+  </section>
+
+  <section id="album" data-nav="Álbum">
+    <div class="head"><div class="k">Corresponsales</div><h2>Usted también es cronista</h2></div>
+    <div class="alb"><div class="album-qr" data-fecha="2027-03-13"><img src="qr-album.png" width="138" height="138" alt="Código QR del álbum de fotos"></div>
+      <div><p>Ayúdenos a guardar cada momento con las fotos que tome durante la velada.</p><p class="album-aviso">El álbum se habilita el día del evento.</p><a class="btn" style="margin-top:12px" href="/album">Subir fotos</a></div></div>
+  </section>
+
+  <section id="rsvp" data-nav="Confirmar" class="grp">
+    <div class="head"><div class="k">Cupón de asistencia</div><h2>¿Contaremos con su presencia?</h2><p>Favor de responder antes del 13 de febrero de 2027</p></div>
+    <div class="cupon">
+      <p>Esta invitación es para</p><p class="rsvp-guest" id="rsvpGuest">Nuestros invitados</p><p id="rsvp-pases-note"></p>
+      <div class="rsvp-pases-display" id="rsvp-pases-display" style="display:none"><span class="rsvp-pases-num" id="rsvp-pases-num">1</span><span id="rsvp-pases-lbl">pases</span></div>
+      <div id="rsvp-bandeja"><div class="rsvp-toggle"><button class="rsvp-toggle-btn" id="btnYes" type="button">Asistiré</button><button class="rsvp-toggle-btn" id="btnNo" type="button">No podré asistir</button></div>
+        <div class="rsvp-fields" id="rsvp-fields" style="display:none"></div>
+        <button type="button" class="btn" id="rsvp-confirm-btn"><span id="rsvp-btn-text">Confirmar asistencia</span></button></div>
+      <div id="rsvp-gracias" style="display:none"><p class="rsvp-gracias-title" id="rsvp-gracias-title"></p><p class="rsvp-gracias-sub" id="rsvp-gracias-sub"></p><button class="btn ghost" id="rsvp-editar-btn" type="button">Modificar mi respuesta</button></div>
+      <p id="rsvp-feedback" role="status"></p>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <img class="pav" src="img/pavorreal.webp" width="640" height="940" alt="Pavorreal, viñeta de cierre">
+    <h2>Hannia Zoé</h2><p>13 de marzo de 2027</p>
+    <div class="tira" aria-hidden="true"><div id="tira"></div></div>
+    <p>Fin de la edición. Gracias por leerla y por acompañarnos.</p>
+    <a href="https://www.instagram.com/elysium.invitaciones" target="_blank" rel="noopener">Diseño por @elysium.invitaciones</a>
+  </footer>
+</main>
+
+<button class="vin" id="vin" type="button" aria-label="Música" aria-pressed="false"><i>HZ</i></button>
+<!-- Canción de la clienta: Lana Del Rey, Salvatore -->
+<audio id="bgAudio" loop preload="auto" src="cancion.mp3"></audio>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+window.scrollTo(0,0);
+var ELY_REDUCE=matchMedia('(prefers-reduced-motion: reduce)').matches,$id=function(i){return document.getElementById(i)};
+/* música: arranca en el primer gesto; el vinilo pausa y reanuda */
+(function(){var a=$id('bgAudio'),v=$id('vin'),started=false;a.volume=.55;
+  function ui(){var p=!a.paused;v.classList.toggle('play',p);v.setAttribute('aria-pressed',p)}
+  a.addEventListener('play',ui);a.addEventListener('pause',ui);
+  function go(){if(started)return;var p=a.play();if(p&&p.then)p.then(function(){started=true}).catch(function(){})}
+  ['pointerup','touchend','click','keydown'].forEach(function(e){document.addEventListener(e,function(ev){if(!(ev.target.closest&&ev.target.closest('#vin')))go()},{capture:true,passive:true})});
+  v.addEventListener('click',function(){started=true;if(a.paused)a.play().catch(function(){});else a.pause()});
+  document.addEventListener('visibilitychange',function(){if(document.hidden){a._h=!a.paused;a.pause()}else if(a._h)a.play().catch(function(){})});
+})();
+/* sobre */
+(function(){var s=$id('envelope-screen'),v=$id('envVideo'),f=$id('env-flash'),w=document.querySelector('.wrap'),tapped=false,done=false;
+  document.documentElement.style.overflow='hidden';
+  function fin(){if(done)return;done=true;f.style.opacity=1;setTimeout(function(){s.remove();document.documentElement.style.overflow='';w.style.visibility='visible';window.scrollTo(0,0);f.style.opacity=0;start()},470)}
+  function tap(){if(tapped)return;tapped=true;s.querySelector('.env-tap').style.display='none';
+    v.addEventListener('playing',function(){v.style.opacity=1},{once:true});v.addEventListener('ended',fin);v.addEventListener('error',fin);
+    v.addEventListener('timeupdate',function(){if(v.duration&&v.currentTime>v.duration-.5)fin()});
+    var p=v.play();if(p&&p.catch)p.catch(fin);setTimeout(function(){if(v.currentTime<.1)fin()},3500);setTimeout(fin,10500)}
+  s.addEventListener('click',tap);s.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')tap()});
+})();
+/* cuenta regresiva: misa 6:00 pm */
+(function(){var T=Date.parse('2027-03-13T18:00:00-06:00'),e=['cD','cH','cM','cS'].map($id);
+  function t(){var d=Math.max(0,T-Date.now());[d/864e5,d%864e5/36e5,d%36e5/6e4,d%6e4/1e3].forEach(function(x,i){x=String(Math.floor(x));if(i)x=x.padStart(2,'0');
+    if(e[i].textContent!==x){e[i].textContent=x;e[i].classList.remove('t');void e[i].offsetWidth;e[i].classList.add('t')}})}t();setInterval(t,1000)})();
+/* álbum: se abre el día del evento */
+(function(){var b=document.querySelector('.album-qr'),p=b.dataset.fecha.split('-');if(new Date()<new Date(+p[0],p[1]-1,+p[2]))b.classList.add('bloqueado')})();
+$id('tira').textContent='La Gaceta de Sociedad  ·  Mis XV Años  ·  Hannia Zoé  ·  Tlalnepantla de Baz  ·  '.repeat(4);
+/* retratos: carrusel 3D */
+var RETRATOS=[{s:'img/tocador.webp'},{s:'img/paseo.webp'},{s:'img/biombo.webp'},{s:'img/llegada.webp'},{s:'img/autora.webp'},{s:'img/damas.webp'}];
+function initRueda(){var r=$id('rueda'),a=$id('aro'),n=RETRATOS.length,R=228,rot=0,vel=0,drag=false,x0=0,last=0,vis=false;
+  RETRATOS.forEach(function(o,i){var c=document.createElement('div');c.className='lam';c.style.transform='rotateY('+360/n*i+'deg) translateZ('+R+'px)';c.innerHTML='<div><img '+(o.foto?'class="foto" ':'')+'src="'+o.s+'" alt=""></div>';a.appendChild(c)});
+  function put(){a.style.transform='translateZ(-'+R+'px) rotateY('+rot.toFixed(2)+'deg)'}put();
+  function f(){if(!vis)return;if(!drag){vel*=.95;rot+=vel+(ELY_REDUCE?0:.16);put()}requestAnimationFrame(f)}
+  new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!vis){vis=true;requestAnimationFrame(f)}else vis=v}).observe(r);
+  r.addEventListener('pointerdown',function(e){drag=true;last=e.clientX;vel=0;r.setPointerCapture(e.pointerId)});
+  r.addEventListener('pointermove',function(e){if(!drag)return;var d=e.clientX-last;last=e.clientX;vel=d*.35;rot+=vel;put()});
+  ['pointerup','pointercancel'].forEach(function(k){r.addEventListener(k,function(){drag=false})})}
+/* entradas */
+function start(){initRueda();var q=document.querySelectorAll('.press,.grp,.up1,.btn');
+  if(!('IntersectionObserver' in window)){q.forEach(function(e){e.classList.add('on','in')});}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('on','in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});q.forEach(function(e){io.observe(e)})}
+  $id('vin').classList.add('show');if(window.__elyShowNav)window.__elyShowNav()}
+</script>
